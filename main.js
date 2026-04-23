@@ -1,8 +1,9 @@
 function determineHeatIndex () {
     let temperature = parseFloat(document.getElementById("temperature").value);
     let humidity = parseFloat(document.getElementById("humidity").value);
-    let heatIndex = temperature + (0.33 * humidity) - 4;
+    let heatIndex = temperature + (0.33 * humidity) - 4; /*formula for calculating heat index*/
 
+    /*criteria*/
     if (heatIndex <= 27) {
         window.alert("Comfortable/Cool");
     } else if (heatIndex > 27 && heatIndex <= 32) {
